@@ -1,9 +1,11 @@
-﻿
+
 Microsoft Visual Studio Solution File, Format Version 12.00
 # Visual Studio Version 17
 VisualStudioVersion = 17.5.33424.131
 MinimumVisualStudioVersion = 10.0.40219.1
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EyeLog", "EyeLog\EyeLog.csproj", "{46B830F3-65EA-4E4D-8C9C-282AA59316C9}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EyeServer", "EyeServer\EyeServer.csproj", "{46B830F3-65EA-4E4D-8C9C-282AA59316C9}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EyeServer.Tests", "EyeServer.Tests\EyeServer.Tests.csproj", "{810D5C4A-6583-4990-99F3-391629A93E01}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -15,6 +17,10 @@ Global
 		{46B830F3-65EA-4E4D-8C9C-282AA59316C9}.Debug|x86.Build.0 = Debug|x86
 		{46B830F3-65EA-4E4D-8C9C-282AA59316C9}.Release|x86.ActiveCfg = Release|x86
 		{46B830F3-65EA-4E4D-8C9C-282AA59316C9}.Release|x86.Build.0 = Release|x86
+		{810D5C4A-6583-4990-99F3-391629A93E01}.Debug|x86.ActiveCfg = Debug|Any CPU
+		{810D5C4A-6583-4990-99F3-391629A93E01}.Debug|x86.Build.0 = Debug|Any CPU
+		{810D5C4A-6583-4990-99F3-391629A93E01}.Release|x86.ActiveCfg = Release|Any CPU
+		{810D5C4A-6583-4990-99F3-391629A93E01}.Release|x86.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
